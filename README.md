@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning **Django**
 
-- 📫 How to reach me **alfonsgonzalezortiz@gmail.com**
+- 📫 How to reach me **alfonsogonzalezortiz@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
